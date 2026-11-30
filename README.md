@@ -1,12 +1,13 @@
 # Room Remote Plugins
 
-Source for the providers and dashboard widgets listed in the Room Remote plugin catalog.
+Source and setup guides for the providers and dashboard widgets listed in the Room Remote plugin catalog.
 
 [Browse plugins](https://plugins.roomremote.com/) · [Plugin format and setup](https://accounts.roomremote.com/plugins/)
 
 ## Plugins
 
 - [Anker SOLIX](plugins/anker-solix/)
+- [Apple Home](plugins/homekit/)
 - [Aqara](plugins/aqara/)
 - [Codex](plugins/codex/)
 - [Dyson](plugins/dyson/)

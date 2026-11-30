@@ -20,3 +20,13 @@ Standalone provider release 1.1.0. The signed registry supplies the exact source
 The bridge directory contains the Mac companion used during Codex pairing.
 
 [View this plugin in the catalog](https://plugins.roomremote.com/plugin/codex/)
+
+### Pair the Mac companion
+
+Download the repository as a ZIP or clone it. On the Mac running Codex, open Terminal in this directory and run:
+
+```sh
+python3 bridge/bridge.py --pair --background
+```
+
+Copy or scan the setup code shown by the bridge in **Room Remote → Plugins → Codex**. Keep the bridge running while you want Codex chat activity on your dashboard. Run `python3 bridge/bridge.py --stop` to stop it.

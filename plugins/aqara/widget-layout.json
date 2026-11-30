@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "aqara",
+  "version": "1.0.0",
+  "layouts": {
+    "aqara:camera": {
+      "small": [
+        {
+          "type": "component",
+          "id": "camera-stream"
+        }
+      ],
+      "medium": [
+        {
+          "type": "component",
+          "id": "camera-stream"
+        }
+      ],
+      "large": [
+        {
+          "type": "component",
+          "id": "camera-stream"
+        }
+      ]
+    }
+  }
+}

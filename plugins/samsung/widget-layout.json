@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": "samsung",
+  "version": "1.0.0",
+  "layouts": {
+    "samsung:appliance": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "samsung:dishwasher": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "samsung:dryer": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "samsung:fan": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "samsung:freezer": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "samsung:microphone": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "samsung:oven": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "samsung:refrigerator": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "samsung:sensor": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "samsung:television": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "samsung:vacuum": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "samsung:washer": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    }
+  }
+}

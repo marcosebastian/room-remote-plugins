@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "dyson",
+  "version": "1.0.0",
+  "layouts": {
+    "dyson:airpurifier": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "dyson:airpurifyhumidifier": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    }
+  }
+}

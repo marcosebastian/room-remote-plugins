@@ -1,0 +1,192 @@
+[
+  {
+    "id": "anker-solix",
+    "version": "1.0.0",
+    "artifacts": {
+      "provider": {
+        "filename": "provider.py",
+        "sha256": "c6b6025a2054d6241d1fa436a0691fd8fdc0b7942dd14d3e108a6c5edc5e9857"
+      },
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "dab70fd0dd0a62a0c90623385170eb85645a48add44c1e9c1e6b00da70669fbf"
+      }
+    }
+  },
+  {
+    "id": "aqara",
+    "version": "1.0.0",
+    "artifacts": {
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "728cb9e505d974bbff66559bcabe78102fbb82df49411b9bf06f776c1e16774a"
+      }
+    }
+  },
+  {
+    "id": "codex",
+    "version": "1.1.0",
+    "artifacts": {
+      "provider": {
+        "filename": "provider.py",
+        "sha256": "02b23411136929f8f0f9d9af3257f964449fcf236aaa208b78216be12006e8b2"
+      },
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "da1a0296dfd02c889f15bf4ca4fdbc26b23bf4a94014c890715099b27b4637fe"
+      }
+    }
+  },
+  {
+    "id": "dyson",
+    "version": "1.0.0",
+    "artifacts": {
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "2b95b5c327d41f29b3f5ed7601e30e90a97f61386c84d9a0b7158286520bb182"
+      }
+    }
+  },
+  {
+    "id": "smarthq",
+    "version": "1.0.0",
+    "artifacts": {
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "da3e58595ccda927deee69c7aad97bae666ae6d23b4b41156b6eb1d13c3fd667"
+      }
+    }
+  },
+  {
+    "id": "nest",
+    "version": "1.0.0",
+    "artifacts": {
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "f51353488d4cedf3015b0179a27562cfab62835043e9df763e2305d2bb9c8b2d"
+      }
+    }
+  },
+  {
+    "id": "hisense",
+    "version": "1.0.1",
+    "artifacts": {
+      "provider": {
+        "filename": "provider.py",
+        "sha256": "97291c2292bf86b9b22bb005b28e88ac27871af81420137c505a7042b8f55d5e"
+      },
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "29ded73d9289a3e9c64d54e2f67678739871cdff6059b60215d775352e2fed33"
+      }
+    }
+  },
+  {
+    "id": "lg",
+    "version": "1.0.0",
+    "artifacts": {
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "03da904f1baeb03cdc9c6cb68f88e045fa4b0dc4cda06720bc4b06d1f05ae420"
+      }
+    }
+  },
+  {
+    "id": "lifx",
+    "version": "1.0.0",
+    "artifacts": {
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "7aae39529a4d3e3952745fcc4204a5dd86f1fdf8eb6fdc9c0c15b0f80d282665"
+      }
+    }
+  },
+  {
+    "id": "litter-robot",
+    "version": "1.0.0",
+    "artifacts": {
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "016816b4f45b35b0a17ef9a453281e250f36d594e78e019c43f87437f819d181"
+      }
+    }
+  },
+  {
+    "id": "caseta",
+    "version": "1.0.0",
+    "artifacts": {
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "8503eb9d2c4f1355c8cc37a84e157a979e621b81339bbb02851ef8da148f9f9a"
+      }
+    }
+  },
+  {
+    "id": "nvidia-shield",
+    "version": "1.1.0",
+    "artifacts": {
+      "provider": {
+        "filename": "provider.py",
+        "sha256": "972262a729c6287c6935d98fef3e0c70d79f7c921e9beedb561ce23fe179f022"
+      },
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "f49e652bac8d281615e728054d6f2315793b34e49447ffd3c7a37cc1b0799a59"
+      }
+    }
+  },
+  {
+    "id": "petlibro",
+    "version": "1.0.0",
+    "artifacts": {
+      "provider": {
+        "filename": "provider.py",
+        "sha256": "288460b03dd8a4c5d7f1cc7f2776268345d933261584e25f2a1652a2e65bb248"
+      },
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "89aaec47265e2190074b1684866fd2f7b45f73699d8a56a3693f918dbd3bc814"
+      }
+    }
+  },
+  {
+    "id": "room-remote",
+    "version": "1.0.0",
+    "artifacts": {
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "24d63505659ed1236004405ac4fdd33a598f516aaa242cc830b789329e6a1156"
+      }
+    }
+  },
+  {
+    "id": "samsung",
+    "version": "1.0.0",
+    "artifacts": {
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "99c9610f69f3be7ae0d04ad62b0908ac8c69b441ec7d0becbb4aefaae10ae49e"
+      }
+    }
+  },
+  {
+    "id": "tesla",
+    "version": "1.0.0",
+    "artifacts": {
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "00d1f993b754acf95177c37967113066214be447270b4dee656604ba0b60b4ce"
+      }
+    }
+  },
+  {
+    "id": "youtube",
+    "version": "1.0.0",
+    "artifacts": {
+      "widgetLayout": {
+        "filename": "widget-layout.json",
+        "sha256": "df96cb32a29d1156577188d65cb53df0fdd259012937ae5299003393f3cc6bf8"
+      }
+    }
+  }
+]

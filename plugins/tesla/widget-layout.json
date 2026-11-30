@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "tesla",
+  "version": "1.0.0",
+  "layouts": {
+    "tesla:energy": {
+      "small": [
+        {"type": "component", "id": "energy-summary"},
+        {"type": "component", "id": "view-more"},
+        {"type": "component", "id": "energy-status"}
+      ],
+      "medium": [
+        {"type": "component", "id": "energy-diagram"},
+        {"type": "component", "id": "energy-flow"},
+        {"type": "component", "id": "energy-charge"},
+        {"type": "component", "id": "view-more"},
+        {"type": "component", "id": "energy-status"}
+      ],
+      "large": [
+        {"type": "component", "id": "energy-diagram"},
+        {"type": "component", "id": "energy-flow"},
+        {"type": "component", "id": "energy-charge"},
+        {"type": "component", "id": "energy-system"},
+        {"type": "component", "id": "view-more"},
+        {"type": "component", "id": "energy-status"}
+      ]
+    }
+  }
+}

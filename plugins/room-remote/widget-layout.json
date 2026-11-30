@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "room-remote",
+  "version": "1.0.0",
+  "layouts": {
+    "builtin:clock": {
+      "small": [
+        {
+          "type": "component",
+          "id": "clock"
+        }
+      ],
+      "medium": [
+        {
+          "type": "component",
+          "id": "clock"
+        }
+      ],
+      "large": [
+        {
+          "type": "component",
+          "id": "clock"
+        }
+      ]
+    },
+    "builtin:weather": {
+      "small": [
+        {
+          "type": "component",
+          "id": "weather"
+        }
+      ],
+      "medium": [
+        {
+          "type": "component",
+          "id": "weather"
+        }
+      ],
+      "large": [
+        {
+          "type": "component",
+          "id": "weather"
+        }
+      ]
+    },
+    "shortcut:scene": {
+      "small": [
+        {
+          "type": "component",
+          "id": "scene-controls"
+        }
+      ],
+      "medium": [
+        {
+          "type": "component",
+          "id": "scene-controls"
+        }
+      ],
+      "large": [
+        {
+          "type": "component",
+          "id": "scene-controls"
+        }
+      ]
+    },
+    "shortcut:automation": {
+      "small": [
+        {
+          "type": "component",
+          "id": "automation-controls"
+        }
+      ],
+      "medium": [
+        {
+          "type": "component",
+          "id": "automation-controls"
+        }
+      ],
+      "large": [
+        {
+          "type": "component",
+          "id": "automation-controls"
+        }
+      ]
+    },
+    "*:light": {
+      "small": [
+        {
+          "type": "component",
+          "id": "light-controls"
+        },
+        {
+          "type": "component",
+          "id": "view-more"
+        }
+      ],
+      "medium": [
+        {
+          "type": "component",
+          "id": "light-controls"
+        },
+        {
+          "type": "component",
+          "id": "view-more"
+        }
+      ],
+      "large": [
+        {
+          "type": "component",
+          "id": "light-controls"
+        },
+        {
+          "type": "component",
+          "id": "view-more"
+        }
+      ]
+    },
+    "*:device": {
+      "small": [
+        {
+          "type": "component",
+          "id": "appliance-controls"
+        }
+      ],
+      "medium": [
+        {
+          "type": "component",
+          "id": "appliance-controls"
+        }
+      ],
+      "large": [
+        {
+          "type": "component",
+          "id": "appliance-controls"
+        }
+      ]
+    }
+  }
+}

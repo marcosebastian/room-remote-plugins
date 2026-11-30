@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "caseta",
+  "version": "1.0.0",
+  "layouts": {
+    "caseta:light": {
+      "small": [
+        {"type": "component", "id": "light-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "light-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "light-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "caseta:switch": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "caseta:shade": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "caseta:fan": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "caseta:remote": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    }
+  }
+}

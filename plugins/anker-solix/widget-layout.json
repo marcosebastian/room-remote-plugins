@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "anker-solix",
+  "version": "1.0.1",
+  "layouts": {
+    "anker-solix:energy": {
+      "small": [
+        {"type": "reading", "id": "gridPower"},
+        {"type": "group", "columns": 2, "children": [
+          {"type": "reading", "id": "battery", "label": "Battery"},
+          {"type": "reading", "id": "solarPower", "label": "Solar"},
+          {"type": "reading", "id": "gridImportEnergy", "label": "Grid import"},
+          {"type": "reading", "id": "gridExportEnergy", "label": "Grid export"}
+        ]},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "reading", "id": "gridPower"},
+        {"type": "group", "columns": 2, "children": [
+          {"type": "reading", "id": "battery", "label": "Battery"},
+          {"type": "reading", "id": "solarPower", "label": "Solar"},
+          {"type": "reading", "id": "outputPower", "label": "Inverter"},
+          {"type": "reading", "id": "loadPower"},
+          {"type": "reading", "id": "gridImportEnergy", "label": "Grid import"},
+          {"type": "reading", "id": "gridExportEnergy", "label": "Grid export"},
+          {"type": "reading", "id": "voltage"},
+          {"type": "reading", "id": "current"}
+        ]},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "reading", "id": "gridPower"},
+        {"type": "group", "columns": 2, "children": [
+          {"type": "reading", "id": "battery", "label": "Battery"},
+          {"type": "reading", "id": "solarPower", "label": "Solar"},
+          {"type": "reading", "id": "outputPower", "label": "Inverter"},
+          {"type": "reading", "id": "loadPower"},
+          {"type": "reading", "id": "batteryPower"},
+          {"type": "reading", "id": "energy", "label": "Solar total"},
+          {"type": "reading", "id": "gridImportEnergy", "label": "Grid import"},
+          {"type": "reading", "id": "gridExportEnergy", "label": "Grid export"},
+          {"type": "reading", "id": "voltage"},
+          {"type": "reading", "id": "current"}
+        ]},
+        {"type": "reading", "id": "powerFactor"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "anker-solix:outlet": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    }
+  }
+}

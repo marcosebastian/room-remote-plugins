@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "codex",
+  "version": "1.0.0",
+  "layouts": {
+    "codex:sensor": {
+      "small": [
+        {"type": "reading", "id": "status"},
+        {"type": "reading", "id": "chat1"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "reading", "id": "status"},
+        {"type": "reading", "id": "chat1"},
+        {"type": "reading", "id": "chat2"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "reading", "id": "status"},
+        {"type": "reading", "id": "chat1"},
+        {"type": "reading", "id": "chat2"},
+        {"type": "reading", "id": "chat3"},
+        {"type": "component", "id": "view-more"}
+      ]
+    }
+  }
+}

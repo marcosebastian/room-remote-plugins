@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "petlibro",
+  "version": "1.1.0",
+  "layouts": {
+    "petlibro:petfeeder": {
+      "small": [
+        {"type": "group", "columns": 2, "children": [
+          {"type": "reading", "id": "status"},
+          {"type": "reading", "id": "foodSupply"}
+        ]},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "group", "columns": 2, "children": [
+          {"type": "reading", "id": "status"},
+          {"type": "reading", "id": "foodSupply"},
+          {"type": "reading", "id": "battery"},
+          {"type": "component", "id": "view-more"}
+        ]}
+      ],
+      "large": [
+        {"type": "group", "columns": 2, "children": [
+          {"type": "reading", "id": "status"},
+          {"type": "reading", "id": "foodSupply"},
+          {"type": "reading", "id": "battery"},
+          {"type": "reading", "id": "wifi"}
+        ]},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "petlibro:petfountain": {
+      "small": [
+        {"type": "group", "columns": 3, "children": [
+          {"type": "reading", "id": "status"},
+          {"type": "reading", "id": "waterLevel"},
+          {"type": "component", "id": "view-more"}
+        ]}
+      ],
+      "medium": [
+        {"type": "group", "columns": 2, "children": [
+          {"type": "reading", "id": "status"},
+          {"type": "reading", "id": "waterLevel"},
+          {"type": "reading", "id": "filterDays"},
+          {"type": "reading", "id": "waterToday", "label": "Today’s intake"}
+        ]},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "group", "columns": 2, "children": [
+          {"type": "reading", "id": "status"},
+          {"type": "reading", "id": "waterLevel"},
+          {"type": "reading", "id": "filterDays"},
+          {"type": "reading", "id": "waterToday", "label": "Today’s intake"},
+          {"type": "reading", "id": "battery"},
+          {"type": "reading", "id": "wifi"}
+        ]},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "petlibro:litterbox": {
+      "small": [
+        {"type": "group", "columns": 3, "children": [
+          {"type": "reading", "id": "status"},
+          {"type": "reading", "id": "wasteDrawer", "label": "Drawer"},
+          {"type": "component", "id": "view-more"}
+        ]}
+      ],
+      "medium": [
+        {"type": "group", "columns": 2, "children": [
+          {"type": "reading", "id": "status"},
+          {"type": "reading", "id": "wasteDrawer"},
+          {"type": "reading", "id": "litterLevel"},
+          {"type": "component", "id": "view-more"}
+        ]}
+      ],
+      "large": [
+        {"type": "group", "columns": 2, "children": [
+          {"type": "reading", "id": "status"},
+          {"type": "reading", "id": "wasteDrawer"},
+          {"type": "reading", "id": "litterLevel"},
+          {"type": "reading", "id": "wifi"}
+        ]},
+        {"type": "component", "id": "view-more"}
+      ]
+    }
+  }
+}

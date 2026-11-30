@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "lg",
+  "version": "1.0.0",
+  "layouts": {
+    "lg:washer": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    },
+    "lg:dryer": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    }
+  }
+}

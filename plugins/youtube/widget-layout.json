@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "youtube",
+  "version": "1.0.0",
+  "layouts": {
+    "youtube:media-player": {
+      "small": [{"type": "component", "id": "youtube-player"}],
+      "medium": [{"type": "component", "id": "youtube-player"}],
+      "large": [{"type": "component", "id": "youtube-player"}]
+    }
+  }
+}

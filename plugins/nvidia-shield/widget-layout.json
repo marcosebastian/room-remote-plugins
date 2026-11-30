@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "nvidia-shield",
+  "version": "1.1.0",
+  "layouts": {
+    "nvidia-shield:media-player": {
+      "small": [
+        {"type": "component", "id": "media-remote"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "media-remote"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "media-remote"},
+        {"type": "component", "id": "view-more"}
+      ]
+    }
+  }
+}

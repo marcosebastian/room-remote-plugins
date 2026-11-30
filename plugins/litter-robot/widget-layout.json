@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "litter-robot",
+  "version": "1.0.0",
+  "layouts": {
+    "litter-robot:litterrobot": {
+      "small": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "appliance-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    }
+  }
+}

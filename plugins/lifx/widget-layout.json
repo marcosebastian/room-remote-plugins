@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "lifx",
+  "version": "1.0.0",
+  "layouts": {
+    "lifx:light": {
+      "small": [
+        {"type": "component", "id": "light-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "medium": [
+        {"type": "component", "id": "light-controls"},
+        {"type": "component", "id": "view-more"}
+      ],
+      "large": [
+        {"type": "component", "id": "light-controls"},
+        {"type": "component", "id": "view-more"}
+      ]
+    }
+  }
+}
